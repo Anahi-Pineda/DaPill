@@ -100,16 +100,17 @@ All patient information shown in screenshots is fictional and was created for de
 
 This repository contains selected components from the original academic prototype.
 
-code/
-
-- login/
-- registration/
-- oxygen/
-- data/
-- shared/
-
-screenshots/
-README.md
+```text
+DaPill/
+|-- code/
+|   |-- login/
+|   |-- registration/
+|   |-- oxygen/
+|   |-- data/
+|   |-- shared/
+|-- screenshots/
+|-- README.md
+```
 
 ## Code Samples Included
 
