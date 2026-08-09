@@ -108,8 +108,8 @@ code/
 - data/
 - shared/
 
-  screenshots/
-  README.md
+screenshots/
+README.md
 
 ## Code Samples Included
 
