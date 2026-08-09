@@ -48,23 +48,27 @@ The project combines patient data management with learning resources about vital
 
 ### Home Page
 
-![DaPill Home Page](screenshots/home.png)
+![DaPill Home Page](screenshots/01-home)
 
 ### Vital Signs Learning Section
 
-![Vital Signs Learning Section](screenshots/learning-section)
+![Vital Signs Learning Section](screenshots/02-learning-section)
+
+### Vital Signs Learning Resources
+
+![Vital Signs Learning Section](screenshots/03-learning-resources)
 
 ### User Dashboard
 
-![User Dashboard](screenshots/dashboard.png)
+![User Dashboard](screenshots/04-dashboard)
 
 ### Patient Data
 
-![Patient Data](screenshots/patient-data.png)
+![Patient Data](screenshots/05-patient-data)
 
 ### Oxygen Saturation Registration
 
-![Oxygen Saturation Registration](screenshots/oxygen-registration.png)
+![Oxygen Saturation Registration](screenshots/06-oxygen-registration)
 
 ## The Story Behind the Name
 
@@ -97,11 +101,11 @@ All patient information shown in screenshots is fictional and was created for de
 This repository contains selected components from the original academic prototype.
 
 code/
-├── login/
-├── registration/
-├── oxygen/
-├── data/
-└── shared/
+|-- login/
+|-- registration/
+|-- oxygen/
+|-- data/
+|-- shared/
 screenshots/
 README.md
 
